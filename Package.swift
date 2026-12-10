@@ -17,8 +17,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AnyThinkLitemobAdapter",
-            url: "https://topon-sdk-release.oss-accelerate.aliyuncs.com/TPN_Release/iosnetwork_2/AnyThinkLitemobAdapter/12.2.4.2.0/AnyThinkLitemobAdapter-12.2.4.2.0.zip",
-            checksum: "TODO_CHECKSUM"
+            url: "https://topon-sdk-release.oss-accelerate.aliyuncs.com/TPN_Release/iosnetwork_2/AnyThinkLitemobAdapter/120204.2.0/AnyThinkLitemobAdapter-120204.2.0.zip",
+            checksum: "d635a1043c1fc23cc4e1025e8880870c6b97ee86b082582886aad019d00fb2e1"
         ),
         .target(
             name: "TPNMediationLitemobAdapterTarget",
